@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+I am Sumit Datta. I have been a software engineer for 16 years. I run Curry Hostel in a Himalayan village, just outside Kalimpong, WB, India. I am currently vibe coding multiple ideas. Helping founders ship with AI, https://nocodo.com
+
 <!--
 **brainless/brainless** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
